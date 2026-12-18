@@ -1,0 +1,235 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000011 /* PocketArenaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000001 /* PocketArenaApp.swift */; };
+		A10000000000000000000012 /* ArenaSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002 /* ArenaSession.swift */; };
+		A10000000000000000000013 /* ArenaCombat.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000003 /* ArenaCombat.swift */; };
+		A10000000000000000000014 /* ArenaGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000004 /* ArenaGeometry.swift */; };
+		A10000000000000000000015 /* Critter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000005 /* Critter.swift */; };
+		A10000000000000000000016 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000006 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000001 /* PocketArenaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketArenaApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000002 /* ArenaSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArenaSession.swift; sourceTree = "<group>"; };
+		A10000000000000000000003 /* ArenaCombat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArenaCombat.swift; sourceTree = "<group>"; };
+		A10000000000000000000004 /* ArenaGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArenaGeometry.swift; sourceTree = "<group>"; };
+		A10000000000000000000005 /* Critter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Critter.swift; sourceTree = "<group>"; };
+		A10000000000000000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000043 /* PocketArena.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = PocketArena.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000046 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000040 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000041 /* PocketArena */,
+				A10000000000000000000042 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000041 /* PocketArena */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000001 /* PocketArenaApp.swift */,
+				A10000000000000000000002 /* ArenaSession.swift */,
+				A10000000000000000000003 /* ArenaCombat.swift */,
+				A10000000000000000000004 /* ArenaGeometry.swift */,
+				A10000000000000000000005 /* Critter.swift */,
+				A10000000000000000000006 /* Assets.xcassets */,
+			);
+			path = PocketArena;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000042 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000043 /* PocketArena.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000047 /* PocketArena */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000049 /* Build configuration list for PBXNativeTarget "PocketArena" */;
+			buildPhases = (
+				A10000000000000000000044 /* Sources */,
+				A10000000000000000000046 /* Frameworks */,
+				A10000000000000000000045 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PocketArena;
+			productName = PocketArena;
+			productReference = A10000000000000000000043 /* PocketArena.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000048 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					A10000000000000000000047 = {
+						CreatedOnToolsVersion = 27.3;
+					};
+				};
+			};
+			buildConfigurationList = A1000000000000000000004A /* Build configuration list for PBXProject "PocketArena" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000040;
+			productRefGroup = A10000000000000000000042 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000047 /* PocketArena */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000045 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000016 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000044 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000011 /* PocketArenaApp.swift in Sources */,
+				A10000000000000000000012 /* ArenaSession.swift in Sources */,
+				A10000000000000000000013 /* ArenaCombat.swift in Sources */,
+				A10000000000000000000014 /* ArenaGeometry.swift in Sources */,
+				A10000000000000000000015 /* Critter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1000000000000000000004B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Карманная арена";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Камера нужна, чтобы отметить четыре угла и показать AR-бой на арене.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leizzer.pocketarena;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A1000000000000000000004C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Карманная арена";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Камера нужна, чтобы отметить четыре угла и показать AR-бой на арене.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leizzer.pocketarena;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A1000000000000000000004D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = Debug;
+		};
+		A1000000000000000000004E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000049 /* Build configuration list for PBXNativeTarget "PocketArena" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000004B /* Debug */,
+				A1000000000000000000004C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1000000000000000000004A /* Build configuration list for PBXProject "PocketArena" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000004D /* Debug */,
+				A1000000000000000000004E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000000000000000000048 /* Project object */;
+}
